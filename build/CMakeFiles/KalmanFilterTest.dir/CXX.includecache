@@ -1,0 +1,30 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+../include/kalmanFilter.hpp
+iostream
+-
+eigen3/Eigen/Dense
+-
+vector
+-
+
+/home/scp0055/KalmanFilter/src/kalmanFilterTest.cpp
+kalmanFilter.hpp
+/home/scp0055/KalmanFilter/src/kalmanFilter.hpp
+iostream
+-
+vector
+-
+fstream
+-
+string
+-
+sstream
+-
+
